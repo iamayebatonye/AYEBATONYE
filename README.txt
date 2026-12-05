@@ -4,8 +4,8 @@ FILES
 - index.html: website content and page structure
 - style.css: design, colors, layout and mobile responsiveness
 - script.js: mobile navigation and automatic copyright year
-- assets/AE-logo.png: official AE monogram logo
-- assets/Ayebatonye.profile.png: profile photograph
+- AE-logo.png: official AE monogram logo
+- Ayebatonye.profile.png: profile photograph
 
 HOW TO PUBLISH WITH GITHUB PAGES
 1. Create a new public repository.
